@@ -1,0 +1,212 @@
+body {
+  background: rgb(236, 235, 240) !important;
+}
+
+
+:root {
+  --primary-color: #2c3e50;
+  --accent-color: #d4af37; // Gold
+  --light-bg: #f8f9fa;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--primary-color);
+  background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  &:hover {
+    background-color: #1a252f;
+    border-color: #1a252f;
+  }
+}
+
+.btn-accent {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  &:hover {
+    background-color: #bfa030;
+    color: white;
+  }
+}
+
+.card {
+  transition: transform 0.3s ease;
+  border: none;
+  &:hover {
+    transform: translateY(-5px);
+  }
+}
+
+.product-img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.badge-gold {
+  background-color: var(--accent-color);
+}
+
+/* ===============================
+   Jewelry / Stone Navbar Styling
+================================ */
+
+.navbar {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.92) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Brand */
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+  transition: transform 0.35s ease;
+}
+
+.navbar-brand:hover {
+  transform: translateY(-1px) scale(1.01);
+}
+
+.navbar-brand .text-warning {
+  color: #d4af37 !important; /* gold */
+}
+
+/* Menu links */
+.navbar-nav .nav-link {
+  font-weight: 600;
+  color: #2c3e50;
+  position: relative;
+  padding: 10px 16px;
+  border-radius: 999px;
+  transition: all 0.35s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  width: 0;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent-color), #f1d171);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: rgba(212, 175, 55, 0.12);
+  color: var(--primary-color);
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 62%;
+}
+
+/* Cart icon */
+.navbar .bi-bag-heart {
+  font-size: 22px;
+  color: #2c3e50;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.navbar .bi-bag-heart:hover {
+  transform: scale(1.12);
+  color: var(--accent-color);
+}
+
+/* Cart badge */
+.navbar .badge {
+  background-color: #d4af37 !important;
+  font-size: 11px;
+}
+
+/* Admin button */
+.dropdown-toggle {
+  border: 1px solid var(--accent-color);
+  color: var(--accent-color);
+  border-radius: 999px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-toggle:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* Dropdown */
+.dropdown-menu {
+  border-radius: 14px;
+  font-size: 14px;
+  border: 1px solid rgba(44, 62, 80, 0.08);
+  box-shadow: 0 16px 34px rgba(28, 34, 44, 0.14);
+  overflow: hidden;
+  animation: menuFadeIn 0.22s ease;
+}
+
+.dropdown-item {
+  padding-top: 9px;
+  padding-bottom: 9px;
+  border-radius: 8px;
+}
+
+.dropdown-item:hover {
+  background-color: rgba(212, 175, 55, 0.14);
+  color: var(--primary-color);
+}
+
+@keyframes menuFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Global soft animations */
+.section-animate {
+  animation: fadeUp 0.8s ease both;
+}
+
+.delay-1 {
+  animation-delay: 0.15s;
+}
+
+.delay-2 {
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn,
+.nav-link,
+.dropdown-item,
+.card,
+img {
+  transition: all 0.3s ease;
+}
+
